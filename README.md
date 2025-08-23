@@ -1,44 +1,32 @@
-# Project Title
+# The Odin Project Solutions
 
-A project built for [The Odin Project](https://www.theodinproject.com/) curriculum.
+This repository contains my solutions to projects from The Odin Project curriculum.
 
-## Live Preview
+## Projects
 
-[View the live project here](https://your-username.github.io/your-repo-name/)
+### Foundations
+- [Recipe Page](/foundations/recipe-page/) - Basic HTML page
+- [Landing Page](/foundations/landing-page/) - CSS & Flexbox
+- [Rock Paper Scissors](/foundations/rock-paper-scissors/) - JavaScript basics
+- [Etch-a-Sketch](/foundations/etch-a-sketch/) - DOM manipulation
+- [Calculator](/foundations/calculator/) - JavaScript logic
 
-## Overview
+### Full Stack JavaScript
+- [Sign-up Form](/fullstack-javascript/sign-up-form/) - Form validation
+- [Admin Dashboard](/fullstack-javascript/admin-dashboard/) - CSS Grid
+- *More projects coming soon*
 
-This project is a [type of project, e.g., a simple todo list app, a weather dashboard, etc.]. It was built to practice and demonstrate skills in [technologies or concepts, e.g., DOM manipulation, API calls, CSS Grid].
+## About
 
-## Features
+Each project includes:
+- Source code
+- Live demo link
+- Notes on what I learned
 
--   **Feature 1:** [e.g., Add and delete items from a list]
--   **Feature 2:** [e.g., Data persists in local storage]
--   **Feature 3:** [e.g., Fully responsive design]
+## Progress
 
-## What I Learned
+Currently working through: JavaScript Basics
 
-Building this helped me solidify my understanding of:
+---
 
--   **Concept 1:** [e.g., Using array methods like `map` and `filter` to manage application state]
--   **Concept 2:** [e.g., Structuring code for readability and maintainability]
--   **The Struggle:** [Briefly mention a specific bug or challenge you overcame. e.g., "Figuring out how to properly update the UI without causing a re-render of the entire list was a key learning moment."]
-
-## Built With
-
--   HTML
--   CSS
--   JavaScript
-
-## Running the Project
-
-1.  Clone the repository
-    ```bash
-    git clone https://github.com/your-username/your-repo-name.git
-    ```
-2.  Navigate to the project directory.
-3.  Open `index.html` in your web browser.
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
+*Last updated: [Date]*

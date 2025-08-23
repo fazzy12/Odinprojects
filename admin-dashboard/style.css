@@ -58,8 +58,38 @@ body {
     margin-bottom: 0.5rem;
     padding-left: 0.5rem;
 }
-        
+
+
 .nav-links {
+    list-style: none;
+}
+        
+.nav-links li {
+    padding: 0.7rem 1rem;
+    margin: 0.3rem 0;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* Space between icon and text */
+}
+        
+.nav-links li:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+}
+        
+/* Material Symbols styling */
+.material-symbols-outlined {
+    font-size: 1.5rem; /* Adjust icon size */
+    width: 24px; /* Fixed width for consistent spacing */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+        
+/* .nav-links {
     list-style: none;
 }
         
@@ -79,7 +109,7 @@ body {
     width: 20px;
     margin-right: 0.5rem;
 }
-        
+         */
 /* Header Styles */
 .header {
     grid-column: 2;
@@ -276,3 +306,4 @@ body {
         grid-column: 1;
     }
 }
+     
